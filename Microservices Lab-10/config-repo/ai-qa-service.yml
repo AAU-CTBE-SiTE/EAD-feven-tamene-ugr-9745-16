@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: ai-qa-service
+
+server:
+  port: 8084
+
+ollama:
+  base-url: http://localhost:11434
+  model: qwen2.5:1.5b
