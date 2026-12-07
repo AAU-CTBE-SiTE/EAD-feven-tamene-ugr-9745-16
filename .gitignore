@@ -33,10 +33,11 @@ build/
 !**/src/test/**/build/
 
 ### VS Code ###
-.vscode/
 
 ### Mac OS ###
 .DS_Store
 .idea/
 target/
 *.iml
+config.bat
+node_modules
