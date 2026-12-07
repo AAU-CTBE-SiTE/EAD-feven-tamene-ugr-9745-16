@@ -1,6 +1,10 @@
 spring:
   application:
     name: ai-qa-service
+  - id: ai-qa-service
+      uri: lb://AI-QA-SERVICE
+      predicates:
+        - Path=/ai/**
 
 server:
   port: 8084
