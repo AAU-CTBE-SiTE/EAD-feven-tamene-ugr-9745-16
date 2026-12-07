@@ -4,6 +4,7 @@ spring:
 
 server:
   port: 8084
+  
 
 ollama:
   base-url: http://localhost:11434
