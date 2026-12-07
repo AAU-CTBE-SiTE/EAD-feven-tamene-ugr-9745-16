@@ -13,14 +13,16 @@ spring:
               uri: lb://CUSTOMER-SERVICE
               predicates:
                 - Path=/customers/**
+
             - id: order-service
               uri: lb://ORDER-SERVICE
               predicates:
                 - Path=/orders/**
+
             - id: analytics-service
-                uri: lb://ANALYTICS-SERVICE
-                predicates:
-                  - Path=/analytics/**
+              uri: lb://ANALYTICS-SERVICE
+              predicates:
+                - Path=/analytics/**
 
 server:
   port: 8080
